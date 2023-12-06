@@ -26,3 +26,17 @@
 * **int getHeatStored()**
 * **void voidFuel()** - removes fuel from reactor
 * **Object[] getFuelInSlot()** - returns table with item name and qty
+
+## Fusion reactor methods
+
+* **boolean hasRecipe()**
+* **enableReactor()** - turn reactor on (does not override redstone input)
+* **disableReactor()** - turn reactor off (disables reactor even if redstone input)
+* **int getPlasmaStability()**
+* **int getEnergyPerTick()**
+* **int getEnergyStored()**
+* **int getHeatStored()**
+* **int getMaxHeatCapacity()**
+* **int setRFAmplification(int val)** - value range 1 - 100
+* **void voidFuel()** - removes fuel from reactor
+* **Object[] getFuelInSlot()** - returns table with item name and qty
