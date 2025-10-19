@@ -9,3 +9,5 @@
 [For mod developers](For-mod-developers)
 
 [Adding Custom Fission Fuels with Kubejs](Adding-Custom-Fission-Fuels-with-Kubejs)
+
+[ParticleStack KubeJS Integration](ParticleStack-KubeJS-Integration)
