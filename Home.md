@@ -1,6 +1,6 @@
 # Main topics
 
-[Computers Support](computers)
+[Computers Integration](Computers-Integration)
 
 [Radiation](radiation)
 
