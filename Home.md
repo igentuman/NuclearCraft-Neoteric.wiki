@@ -8,4 +8,4 @@
 
 [For mod developers](For-mod-developers)
 
-[custom fission fuels with kubejs](kubejs-fission-fuels)
+[Adding Custom Fission Fuels with Kubejs](Adding-Custom-Fission-Fuels-with-Kubejs)
