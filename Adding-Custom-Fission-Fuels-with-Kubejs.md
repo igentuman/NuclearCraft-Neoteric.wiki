@@ -1,5 +1,3 @@
-# Modpack Developer Guide: Adding Custom Fission Fuels
-
 This guide explains how to add custom fission reactor fuels to NuclearCraft-Neoteric using KubeJS integration.
 
 ---
